@@ -24,8 +24,6 @@ Currently, I am strengthening my skills in Python, SQL, Data Analytics, and Arti
 
 ### 🔭 Projects & Explorations
 
-### 🔭 Projects & Explorations
-
 * **DermalScan AI – AI-Based Skin Analysis System**
     * **Description:** An AI-powered facial skin analysis project designed to identify and classify visible skin-related conditions using image classification techniques.
     * **Technologies:** Python, Deep Learning, EfficientNet, Computer Vision, Gradio.
